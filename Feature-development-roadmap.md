@@ -55,13 +55,13 @@ flowchart TD
 
 # Mod of <a href="https://github.com/ozh/ozh-tweet-archiver-theme">ozh/ozh-tweet-archiver-theme</a>
 
-🟡 Rewrite using semantic tags instead of `<div>`s
+✅ Rewrite using semantic tags instead of `<div>`s
 
 ✅ Add Twitter references and tools sidebar
 
 ⭕️ Rewrite for proper responsiveness
 
-⭕️ Add web intents to allow likes & retweets from nest
+✅ Add web intents to allow likes & retweets from nest
 
 ⭕️ Add WordPress customizer GUI support with editable widgets
 
