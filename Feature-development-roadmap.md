@@ -17,9 +17,16 @@
 
 ⭕️ How to import archive to WordPress
 
-⭕️ Nest workflow
+🟡 Nest workflow
 
 - Tweets created from WordPress will not be published to Twitter (would create archive loop), but publishing to Twitter will save back to WordPress
+
+```mermaid
+flowchart TD
+    WordPress -- tweet from dashboard --> Twitter;
+    Twitter -- archiver --> WordPress;
+    WordPress -- tweet as new post --> WordPress;
+```
 
 # glitch.me browser app for tweetsJS-to-tweetsCSV.pl
 
