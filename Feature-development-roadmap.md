@@ -49,9 +49,18 @@ flowchart TD
 - Adding "edited on" and timestamp likely sufficient
 - Prefer integrating a diffchecker plugin to make changes readable
 
-⭕️ Integrate WP Twitter Threads unroller https://wordpress.org/plugins/wp-twitter-threads/
+⭕️ Create threads hierarchical taxonomy
 
-- Verify if thread unrolled within last 3,200 tweets will remain unrolled once it goes past the 3,200 threshold
+- Add tweets to a thread by putting them in the same thread category with a topic
+- Set thread taxonomy to display with oldest tweet first
+- Create an archive page showing all threads by topic (use native interface for adding descriptions/summaries)
+
+⭕️ Create mentions non-hierarchical taxonomy
+
+- Keeps mentions separate from hashtags
+- Link mentions to users to associate tweets with contact management system
+- Call mentions of user when viewing user’s page along with contact book entry
+- Backend to include contact management system, but frontend to only display conversations
 
 # Mod of <a href="https://github.com/ozh/ozh-tweet-archiver-theme">ozh/ozh-tweet-archiver-theme</a>
 
