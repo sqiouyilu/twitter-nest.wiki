@@ -51,7 +51,8 @@ flowchart TD
 
 ⭕️ Create threads hierarchical taxonomy
 
-- Add tweets to a thread by putting them in the same thread category with a topic
+- Add tweets to a thread by putting them in the same thread category
+- Organize threads with topics non-hierarchical taxonomy (tags specific to threads, separate from tags on individual tweets)
 - Set thread taxonomy to display with oldest tweet first
 - Create an archive page showing all threads by topic (use native interface for adding descriptions/summaries)
 
