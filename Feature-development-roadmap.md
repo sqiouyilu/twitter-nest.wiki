@@ -37,11 +37,21 @@ flowchart TD
 
 # Mod of <a href="https://github.com/ozh/ozh-tweet-archiver">ozh/ozh-tweet-archiver</a>
 
+⭕️ Creat default Tweet post type
+
+- Allows you to use Post type for posts and distinguish them from Tweets, which may have special behavior with code snippets 
+
 ⭕️ Add ability to auto-import multimedia
 
 - Plugin currently hotlinks to Twitter
 - Need a way to make a local backup
 - Ideally include some mechanism to define import size limits and specify which types are downloaded (e.g. exclude video)
+
+⭕️ Attach multimedia to tweets as custom field
+
+- Allow up to four per post as custom fields, preserving order
+- Render as photo sets according to Twitter behavior
+- Ideally combine with import multimedia for native UI
 
 ⭕️ Add flag when tweet data has been edited on WordPress and varies from import
 
