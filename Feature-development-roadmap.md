@@ -79,11 +79,11 @@ flowchart TD
 
 ✅ Add Twitter references and tools sidebar
 
-⭕️ Rewrite for proper responsiveness
+✅ Rewrite for proper responsiveness (completed 11/20/2022)
 
 ✅ Add web intents to allow likes & retweets from nest
 
-⭕️ Add WordPress customizer GUI support with editable widgets
+✅ Add WordPress customizer GUI support with editable widgets (completed 11/20/2022)
 
 ✅ Include page of links to Twitter settings (*demo:* https://s.qiouyi.lu/tweets/settings)
 
